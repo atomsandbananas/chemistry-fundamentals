@@ -1,0 +1,517 @@
+{
+  "subtitle": "Introduction",
+  "file": "Chemistry-01-Animated.html",
+  "reviewSlide": 61,
+  "cover": "chai",
+  "sections": [
+    {
+      "number": "1.1",
+      "title": "The Study of Chemistry",
+      "start": 3,
+      "end": 11,
+      "description": "Atoms, molecules and scientific evidence",
+      "icon": "flask"
+    },
+    {
+      "number": "1.2",
+      "title": "Classifications of Matter",
+      "start": 12,
+      "end": 20,
+      "description": "States of matter, elements, compounds and mixtures",
+      "icon": "crystal"
+    },
+    {
+      "number": "1.3",
+      "title": "Properties of Matter",
+      "start": 21,
+      "end": 31,
+      "description": "Physical and chemical changes, separation techniques",
+      "icon": "magnet"
+    },
+    {
+      "number": "1.4",
+      "title": "The Nature of Energy",
+      "start": 32,
+      "end": 37,
+      "description": "Kinetic and potential energy, heat and work",
+      "icon": "bolt"
+    },
+    {
+      "number": "1.5",
+      "title": "Units of Measurement",
+      "start": 38,
+      "end": 47,
+      "description": "SI units, mass, temperature, volume and density",
+      "icon": "ruler"
+    },
+    {
+      "number": "1.6",
+      "title": "Uncertainty in Measurement",
+      "start": 48,
+      "end": 53,
+      "description": "Precision, accuracy and significant figures",
+      "icon": "balance"
+    },
+    {
+      "number": "1.7",
+      "title": "Dimensional Analysis",
+      "start": 54,
+      "end": 58,
+      "description": "Conversion factors and calculations with units",
+      "icon": "calc"
+    }
+  ],
+  "slides": [
+    {
+      "number": 1,
+      "title": "Where did the sugar go?",
+      "label": "Introduction",
+      "keywords": "chai sugar introduction"
+    },
+    {
+      "number": 2,
+      "title": "Chapter 1 at a glance",
+      "label": "Introduction",
+      "keywords": "chapter map contents"
+    },
+    {
+      "number": 3,
+      "title": "What does chemistry help us explain?",
+      "keywords": "solar panel electricity observation"
+    },
+    {
+      "number": 4,
+      "title": "What is the difference between an atom and a molecule?",
+      "keywords": "elements particles"
+    },
+    {
+      "number": 5,
+      "title": "Can the same atoms make different substances?",
+      "keywords": "ethanol dimethyl ether isomers structure"
+    },
+    {
+      "number": 6,
+      "title": "Which elements are common in nature?",
+      "keywords": "abundance earth universe crust body"
+    },
+    {
+      "number": 7,
+      "title": "A sugar crystal comes apart in water",
+      "keywords": "dissolving solution sugar water",
+      "animation": {
+        "title": "Sugar in Water",
+        "file": "Animations/07-Sugar-in-Water.gif"
+      }
+    },
+    {
+      "number": 8,
+      "title": "How could we test the claim that sugar vanishes?",
+      "keywords": "mass conservation closed system",
+      "animation": {
+        "title": "Sealed Jar",
+        "file": "Animations/08-Sealed-Jar.gif"
+      }
+    },
+    {
+      "number": 9,
+      "title": "What makes an explanation scientific?",
+      "keywords": "hypothesis experiment scientific method theory law"
+    },
+    {
+      "number": 10,
+      "title": "Which statement is an observation?",
+      "keywords": "inference sugar water",
+      "practice": true
+    },
+    {
+      "number": 11,
+      "title": "What can a balance prove?",
+      "keywords": "mass sealed bottle soda conservation",
+      "practice": true
+    },
+    {
+      "number": 12,
+      "title": "How do particles move in each state?",
+      "keywords": "solid liquid gas phase",
+      "animation": {
+        "title": "States of Matter",
+        "file": "Animations/12-States-of-Matter.gif"
+      }
+    },
+    {
+      "number": 13,
+      "title": "Is a clear liquid always pure?",
+      "keywords": "homogeneous heterogeneous solutions mixture"
+    },
+    {
+      "number": 14,
+      "title": "How do we read an element symbol?",
+      "keywords": "periodic table symbols"
+    },
+    {
+      "number": 15,
+      "title": "How many substances and phases can you see?",
+      "keywords": "mixtures phases"
+    },
+    {
+      "number": 16,
+      "title": "Why does one tube collect twice as much gas?",
+      "keywords": "electrolysis water decomposition hydrogen oxygen",
+      "animation": {
+        "title": "Electrolysis of Water",
+        "file": "Animations/16-Electrolysis-of-Water.gif"
+      }
+    },
+    {
+      "number": 17,
+      "title": "Why is water mostly oxygen by mass?",
+      "keywords": "mass composition hydrogen water"
+    },
+    {
+      "number": 18,
+      "title": "What happens when hydrogen reacts with oxygen?",
+      "keywords": "formation water reaction",
+      "animation": {
+        "title": "Formation of Water",
+        "file": "Animations/18-Formation-of-Water.gif"
+      }
+    },
+    {
+      "number": 19,
+      "title": "Can an element contain molecules?",
+      "keywords": "oxygen molecule pure substance",
+      "practice": true
+    },
+    {
+      "number": 20,
+      "title": "Two clear glasses and a layer of crystals",
+      "keywords": "solution evaporation",
+      "practice": true
+    },
+    {
+      "number": 21,
+      "title": "Which properties depend on the amount?",
+      "keywords": "intensive extensive mass volume",
+      "animation": {
+        "title": "Mass and Volume",
+        "file": "Animations/21-Mass-and-Volume.gif"
+      }
+    },
+    {
+      "number": 22,
+      "title": "Do bubbles always mean a chemical reaction?",
+      "keywords": "boiling water physical changes",
+      "animation": {
+        "title": "Boiling Water",
+        "file": "Animations/22-Boiling-Water.gif"
+      }
+    },
+    {
+      "number": 23,
+      "title": "What tells us that a reaction took place?",
+      "keywords": "copper reaction chemical change",
+      "animation": {
+        "title": "Copper Reaction",
+        "file": "Animations/23-Copper-Reaction.gif"
+      }
+    },
+    {
+      "number": 24,
+      "title": "Which property separates iron from sand?",
+      "keywords": "magnetic separation iron sand",
+      "animation": {
+        "title": "Magnetic Separation",
+        "file": "Animations/24-Magnetic-Separation.gif"
+      }
+    },
+    {
+      "number": 25,
+      "title": "What does a chai strainer remove?",
+      "keywords": "filtration filter tea leaves",
+      "animation": {
+        "title": "Filtration",
+        "file": "Animations/25-Filtration.gif"
+      }
+    },
+    {
+      "number": 26,
+      "title": "How can we recover water from a salt solution?",
+      "keywords": "simple distillation recovery salt",
+      "animation": {
+        "title": "Simple Distillation",
+        "file": "Animations/26-Simple-Distillation.gif"
+      }
+    },
+    {
+      "number": 27,
+      "title": "Can we recover the salt as well?",
+      "keywords": "evaporation salt crystallisation crystallization",
+      "animation": {
+        "title": "Crystallisation",
+        "file": "Animations/27-Crystallisation.gif"
+      }
+    },
+    {
+      "number": 28,
+      "title": "Is black ink a single dye?",
+      "keywords": "ink dye paper chromatography",
+      "animation": {
+        "title": "Paper Chromatography",
+        "file": "Animations/28-Paper-Chromatography.gif"
+      }
+    },
+    {
+      "number": 29,
+      "title": "Which dye leaves the column first?",
+      "keywords": "column chromatography",
+      "animation": {
+        "title": "Column Chromatography",
+        "file": "Animations/29-Column-Chromatography.gif"
+      }
+    },
+    {
+      "number": 30,
+      "title": "What gets through the filter?",
+      "keywords": "sand salt filtration",
+      "practice": true
+    },
+    {
+      "number": 31,
+      "title": "Can you recover all three ingredients?",
+      "keywords": "sand salt water separation distillation",
+      "practice": true
+    },
+    {
+      "number": 32,
+      "title": "Where does a bicycle get its speed?",
+      "keywords": "bicycle gravitational potential"
+    },
+    {
+      "number": 33,
+      "title": "What changes when speed doubles?",
+      "keywords": "kinetic speed",
+      "animation": {
+        "title": "Kinetic Energy",
+        "file": "Animations/33-Kinetic-Energy.gif"
+      }
+    },
+    {
+      "number": 34,
+      "title": "Where does electrical potential energy come from?",
+      "keywords": "electric charges attraction repulsion",
+      "animation": {
+        "title": "Opposite Charges",
+        "file": "Animations/34-Opposite-Charges.gif"
+      }
+    },
+    {
+      "number": 35,
+      "title": "Can water warm up without a hot object?",
+      "keywords": "temperature work energy heat transfer",
+      "animation": {
+        "title": "Heat and Work",
+        "file": "Animations/35-Heat-and-Work.gif"
+      }
+    },
+    {
+      "number": 36,
+      "title": "How much kinetic energy remains?",
+      "keywords": "bicycle speed kinetic",
+      "practice": true
+    },
+    {
+      "number": 37,
+      "title": "Two trolleys roll to a stop",
+      "keywords": "kinetic trolleys",
+      "practice": true
+    },
+    {
+      "number": 38,
+      "title": "What does a measurement tell us?",
+      "keywords": "SI quantities units"
+    },
+    {
+      "number": 39,
+      "title": "Would your mass change on the Moon?",
+      "keywords": "gravity weight earth moon",
+      "animation": {
+        "title": "Weight and Gravity",
+        "file": "Animations/39-Weight-and-Gravity.gif"
+      }
+    },
+    {
+      "number": 40,
+      "title": "What does a metric prefix change?",
+      "keywords": "metric prefixes length"
+    },
+    {
+      "number": 41,
+      "title": "How big is a change of one kelvin?",
+      "keywords": "temperature scales celsius fahrenheit kelvin",
+      "animation": {
+        "title": "Temperature Scales",
+        "file": "Animations/41-Temperature-Scales.gif"
+      }
+    },
+    {
+      "number": 42,
+      "title": "Which instrument would you choose?",
+      "keywords": "volumetric glassware flask pipette cylinder",
+      "animation": {
+        "title": "Volumetric Glassware",
+        "file": "Animations/42-Volumetric-Glassware.gif"
+      }
+    },
+    {
+      "number": 43,
+      "title": "How do you measure the volume of a stone?",
+      "keywords": "water displacement volume stone",
+      "animation": {
+        "title": "Water Displacement",
+        "file": "Animations/43-Water-Displacement.gif"
+      }
+    },
+    {
+      "number": 44,
+      "title": "Does a 1 L bottle of oil contain 1 kg?",
+      "keywords": "density oil mass volume"
+    },
+    {
+      "number": 45,
+      "title": "How much energy is a food Calorie?",
+      "keywords": "kilocalorie joules food energy"
+    },
+    {
+      "number": 46,
+      "title": "What changes when you pour out half?",
+      "keywords": "density oil mass volume",
+      "practice": true
+    },
+    {
+      "number": 47,
+      "title": "Does the packet contain the stated volume?",
+      "keywords": "density oil mass volume",
+      "practice": true
+    },
+    {
+      "number": 48,
+      "title": "Which digit do you have to estimate?",
+      "keywords": "reading meniscus graduated cylinder volume estimate",
+      "animation": {
+        "title": "Reading the Meniscus",
+        "file": "Animations/48-Reading-the-Meniscus.gif"
+      }
+    },
+    {
+      "number": 49,
+      "title": "Can a balance be consistently wrong?",
+      "keywords": "balance precision accuracy errors mass",
+      "animation": {
+        "title": "Balance Readings",
+        "file": "Animations/49-Balance-Readings.gif"
+      }
+    },
+    {
+      "number": 50,
+      "title": "What does the final zero tell you?",
+      "keywords": "zero significant digits figures"
+    },
+    {
+      "number": 51,
+      "title": "Which digits should the answer keep?",
+      "keywords": "rounding significant figures arithmetic",
+      "animation": {
+        "title": "Significant Figures",
+        "file": "Animations/51-Significant-Figures.gif"
+      }
+    },
+    {
+      "number": 52,
+      "title": "How many significant figures are there?",
+      "keywords": "trailing zeros significant figures",
+      "practice": true
+    },
+    {
+      "number": 53,
+      "title": "How precisely can you report the density?",
+      "keywords": "density precision",
+      "practice": true
+    },
+    {
+      "number": 54,
+      "title": "Which way up does the conversion factor go?",
+      "keywords": "unit cancellation conversion factors",
+      "animation": {
+        "title": "Unit Cancellation",
+        "file": "Animations/54-Unit-Cancellation.gif"
+      }
+    },
+    {
+      "number": 55,
+      "title": "Why does a cubic metre hold 1,000 litres?",
+      "keywords": "litres liters volume cubic metre",
+      "animation": {
+        "title": "Cubic Metre",
+        "file": "Animations/55-Cubic-Metre.gif"
+      }
+    },
+    {
+      "number": 56,
+      "title": "How much oil does a 2.50 L can hold by mass?",
+      "keywords": "density oil converting units mass",
+      "animation": {
+        "title": "Converting Units",
+        "file": "Animations/56-Converting-Units.gif"
+      }
+    },
+    {
+      "number": 57,
+      "title": "Which conversion gives a mass?",
+      "keywords": "density mass conversion",
+      "practice": true
+    },
+    {
+      "number": 58,
+      "title": "How much sugar goes into each glass?",
+      "keywords": "concentration sugar conversion",
+      "practice": true
+    },
+    {
+      "number": 59,
+      "title": "So where did the sugar go?",
+      "label": "Recap",
+      "keywords": "recap sugar solution chai"
+    },
+    {
+      "number": 60,
+      "title": "Could you solve this without your notes?",
+      "label": "Revision",
+      "keywords": "revision recall"
+    },
+    {
+      "number": 61,
+      "title": "True or false? Matter and change",
+      "label": "Chapter review",
+      "keywords": "review quiz matter change"
+    },
+    {
+      "number": 62,
+      "title": "True or false? Energy and measurement",
+      "label": "Chapter review",
+      "keywords": "review quiz energy measurement"
+    },
+    {
+      "number": 63,
+      "title": "Chapter references",
+      "label": "References",
+      "keywords": "bibliography sources textbook"
+    }
+  ],
+  "extras": [
+    {
+      "title": "Cathode rays",
+      "label": "Chapter 2 preview",
+      "file": "Animations/Bonus-Cathode-Rays.gif"
+    }
+  ]
+}
